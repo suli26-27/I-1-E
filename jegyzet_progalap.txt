@@ -768,3 +768,19 @@ Oktatás > Programozás > Programozási tételek > Mondatszerű leírás
 szit.hu/int
 
 https://www.libri.hu/konyv/steve_krug.ne-tord-a-fejem.html
+
+Legközelebb:
+	Gyakorlás vizsgára és dolgozatra
+		Téma: fájlkezelés
+
+
+
+
+==================
+
+2026-12-02
+
+__Gyakorlás vizsgára és dolgozatra__
+
+https://szit.hu/doku.php?id=oktatas:programozas:feladatok:altalanos#feladat_0817
+
