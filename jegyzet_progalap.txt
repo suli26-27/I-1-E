@@ -818,6 +818,8 @@ A line tartalmát darabolja osztlopontkén, külön-külön változókba.
 Készítsen osztályt, ami lehetővé teszi egy sor tárolását egy objektumban
 	Külön fájlba
 Készítsen objektumot a létrehozott osztállyal a beolvasott sorokból
+Fűzze az objektumot a dolgozólistához
+Írjon függvényt, ami megoldja az első feladatot.
 
 
 
