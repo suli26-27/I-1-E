@@ -780,7 +780,47 @@ Legközelebb:
 
 2026-12-02
 
-__Gyakorlás vizsgára és dolgozatra__
+__Utolsó dolgozat__
 
+200%
+2026-12-16
+Fájlkezelős feladat
+Programozási feladatgyűjteményből
+
+__Gyakorlás vizsgára__
+
+1 feladatrész gyakorlat
+
+szit.hu/int
+Programozás - Feladat 001
+
+__Gyakorlás dolgozatra__
 https://szit.hu/doku.php?id=oktatas:programozas:feladatok:altalanos#feladat_0817
+
+szit.hu
+Oktatás > Programozás > Feladatok > Általános
+Feladat 0817
+
+Készítsen üres osztályt App néven
+Írjon egy üres konstrukort
+A konstruktorban inicializálja a filename változót
+	tekekft.txt
+A konstruktorban inicializáljon egy üres tömböt a dolgozok számára
+	employeeList
+Írjon függényt readContent néven, üres
+A readContent függvényben nyissák meg olvasásra a fájlt.
+	Zárják is be.
+	Használják a konstruktorban létrehozott filename változót
+Olvassa be fájl tartalmát egy lines nevű változóba
+Járja be a lines nevű listát, ne tegyen semmit
+A bejárás során törölje a sorvége jeleket, tárolja line változóban.
+A line tartalmát darabolja osztlopontkén, külön-külön változókba.
+Készítsen osztályt, ami lehetővé teszi egy sor tárolását egy objektumban
+	Külön fájlba
+Készítsen objektumot a létrehozott osztállyal a beolvasott sorokból
+
+
+
+
+
 
